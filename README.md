@@ -3,38 +3,45 @@
 
 # Harshita Pulavarti
 
-**AI/ML Developer · Research · IIT Kharagpur**
+**AI/ML · Research · IIT Kharagpur**
 
-Building and experimenting with machine learning systems, NLP applications and data-driven solutions.
+Working on machine learning, NLP, information retrieval and data-driven systems.
 
-[GitHub](https://github.com/panicAtTheCompile) · [LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:harshitapulavarti@gmail.com)
+[GitHub](https://github.com/panicAtTheCompile) · [LinkedIn](www.linkedin.com/in/harshitapulavarti) · [Email](mailto:harshitapulavarti@gmail.com)
 
 </div>
 
 ---
 
+## About Me
+
+I'm a Civil Engineering undergraduate at IIT Kharagpur, interested in machine learning, NLP and applied research.
+
+I enjoy working across the ML pipeline, from data processing and experimentation to model development, evaluation and deployment.
+
 ## Areas of Work
 
-| Machine Learning | NLP & Information Retrieval |
+| Area | Focus |
 |:---|:---|
-| Predictive modeling, feature engineering, model evaluation and benchmarking | RAG, LLM applications, semantic search, sentiment analysis and document processing |
-
-| Data & Analytics | Statistics & Quantitative Modeling |
-|:---|:---|
-| Python, SQL, data analysis and visualization | Probability, Monte Carlo simulation and financial analysis |
+| NLP & LLMs | RAG pipelines, LangChain, LangGraph, sentiment analysis |
+| Machine Learning | Scikit-learn, feature engineering, model evaluation, benchmarking |
+| Document AI | OCR, contract intelligence, classification, PDF parsing |
+| Quantitative Modeling | Monte Carlo simulation, probability modeling, financial analysis |
 
 ## Experience
 
-**Research Intern — University of Victoria**
-- Music Information Retrieval
+**Incoming DS Intern - eBay
 
-**AI Systems Intern — ICAR**
-- Developing a RAG-based academic assistant for over 1,000 students.
+**Research Intern - University of Victoria**
+- Music Information Retrieval and beat-tracking evaluation.
 
-**ML Intern — FusionAIX**
+**AI Systems Intern - ICAR**
+- Building a RAG-based academic assistant for over 1,000 students.
+
+**ML Intern - FusionAIX**
 - Machine learning development, on-site, Hyderabad.
 
-## Selected Projects
+## Featured Projects
 
 | Project | What it does |
 | --- | --- |
@@ -43,18 +50,17 @@ Building and experimenting with machine learning systems, NLP applications and d
 | [MIR Benchmarking Study](https://github.com/panicAtTheCompile/mir-benchmarking-study) | Beat-tracking evaluation on 993 tracks (UVic Research) |
 | [Dead Heat Analysis](https://github.com/panicAtTheCompile/dead-heat-analysis) | Monte Carlo + Kelly Criterion on 500+ historical records |
 
-## Contribution Activity
+## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=panicAtTheCompile&bg_color=171321&color=E8DDF8&line=CDBCF5&point=F4AFCF&area=true&area_color=49345E&title_color=F4AFCF&hide_border=true&custom_title=Contribution%20History" width="100%" alt="Contribution Graph" />
+<img src="https://streak-stats.demolab.com/?user=panicAtTheCompile&background=211B2B&border=493A59&stroke=493A59&ring=C8B6E8&fire=EBAFCB&currStreakNum=F5DCEC&sideNums=C8B6E8&currStreakLabel=EBAFCB&sideLabels=DCCFEF&dates=BBAACB&hide_border=false" width="90%" alt="GitHub Contribution Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=panicAtTheCompile&bg_color=211B2B&color=E5D8F2&line=C8B6E8&point=EBAFCB&area=true&area_color=8E79B5&title_color=EBAFCB&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Graph" />
 
 </div>
 
 ---
 
-<div align="center">
-
-[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](https://github.com/panicAtTheCompile) · [Email](mailto:harshitapulavarti@gmail.com)
-
-</div>
