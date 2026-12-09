@@ -69,7 +69,6 @@ I like owning the whole ML pipeline, end to end:
 
 | | Role | Where | What I did |
 |:--:|:--|:--|:--|
-| ♪ | **Incoming Data Science Intern** | eBay |  |
 | ♪ | **Research Intern** | University of Victoria | Music Information Retrieval and beat-tracking evaluation |
 | ✿ | **AI Systems Intern** | ICAR | Building a RAG-based academic assistant for 1,000+ students |
 | ◇ | **ML Intern** | FusionAIX · Hyderabad | On-site machine learning development |
