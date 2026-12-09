@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-FBE4EF?style=for-the-badge&logo=linkedin&logoColor=8A6AA8" /></a>
+<a href="https://www.linkedin.com/in/harshitapulavarti/"><img src="https://img.shields.io/badge/LinkedIn-FBE4EF?style=for-the-badge&logo=linkedin&logoColor=8A6AA8" /></a>
 <a href="mailto:harshitapulavarti@gmail.com"><img src="https://img.shields.io/badge/Email-EFE6FA?style=for-the-badge&logo=gmail&logoColor=C07A9F" /></a>
 <a href="https://github.com/panicAtTheCompile"><img src="https://img.shields.io/badge/GitHub-F7E9F6?style=for-the-badge&logo=github&logoColor=7A5C8E" /></a>
 <img src="https://komarev.com/ghpvc/?username=panicAtTheCompile&label=profile%20views&color=d8c4ee&style=for-the-badge" />
@@ -19,7 +19,7 @@
 
 ### ˚₊‧ about me
 
-> Civil Engineering undergraduate at **IIT Kharagpur**, quietly obsessed with machine learning, NLP and applied research.
+> Civil Engineering undergraduate at **IIT Kharagpur**, exploring machine learning, NLP and data-driven systems.
 
 I like owning the whole ML pipeline, end to end:
 
@@ -69,6 +69,7 @@ I like owning the whole ML pipeline, end to end:
 
 | | Role | Where | What I did |
 |:--:|:--|:--|:--|
+| ♪ | **Incoming Data Science Intern** | eBay |  |
 | ♪ | **Research Intern** | University of Victoria | Music Information Retrieval and beat-tracking evaluation |
 | ✿ | **AI Systems Intern** | ICAR | Building a RAG-based academic assistant for 1,000+ students |
 | ◇ | **ML Intern** | FusionAIX · Hyderabad | On-site machine learning development |
@@ -155,7 +156,7 @@ Monte Carlo simulation and Kelly Criterion sizing.
 
 <div align="center">
 <br/>
-<sub><i>let's build something lovely: <a href="YOUR_LINKEDIN_URL">linkedin</a> · <a href="mailto:harshitapulavarti@gmail.com">email</a> · <a href="https://github.com/panicAtTheCompile">github</a></i></sub>
+<sub><i>let's build something lovely: <a href="https://www.linkedin.com/in/harshitapulavarti/">linkedin</a> · <a href="mailto:harshitapulavarti@gmail.com">email</a> · <a href="https://github.com/panicAtTheCompile">github</a></i></sub>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E2D6F8,50:F3E1F7,100:FDE2EE&height=110&section=footer" width="100%" />
