@@ -139,16 +139,6 @@ Monte Carlo simulation and Kelly Criterion sizing.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FDE2EE,100:E2D6F8&height=2" width="100%" />
 
-### ˚₊‧ github activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=panicAtTheCompile&background=FFF7FB&border=EADCF3&stroke=EADCF3&ring=D6B9EC&fire=E9A3C7&currStreakNum=7E5FA0&sideNums=B48BC9&currStreakLabel=CF7FAA&sideLabels=9C82B5&dates=B9A7C9&hide_border=false&border_radius=14" width="88%" alt="GitHub Contribution Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=panicAtTheCompile&bg_color=FFF7FB&color=9C82B5&line=E2A6C6&point=B48BC9&area=true&area_color=F3DDF0&title_color=C57BA3&hide_border=true&radius=14&custom_title=contribution%20activity%20%E2%9C%A6" width="100%" alt="GitHub Contribution Graph" />
-
 </div>
 
 <!-- ───────────────────────── footer ───────────────────────── -->
