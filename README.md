@@ -143,9 +143,5 @@ Monte Carlo simulation and Kelly Criterion sizing.
 
 <!-- ───────────────────────── footer ───────────────────────── -->
 
-<div align="center">
-<br/>
-<sub><i>let's build something lovely: <a href="https://www.linkedin.com/in/harshitapulavarti/">linkedin</a> · <a href="mailto:harshitapulavarti@gmail.com">email</a> · <a href="https://github.com/panicAtTheCompile">github</a></i></sub>
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E2D6F8,50:F3E1F7,100:FDE2EE&height=110&section=footer" width="100%" />
