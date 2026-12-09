@@ -1,24 +1,40 @@
 
-# Hi, I'm Harshita
+<div align="center">
 
-#### AI/ML Developer · IIT Kharagpur
+# Harshita Pulavarti
 
-I work on machine learning systems, NLP, information retrieval, statistical modeling and applied research. I enjoy taking ideas from experimentation to working implementations.
+**AI/ML Developer · Research · IIT Kharagpur**
 
-## What I work on
+Building and experimenting with machine learning systems, NLP applications and data-driven solutions.
 
-- NLP & LLMs — RAG pipelines, LangChain, LangGraph, sentiment analysis
-- Data & ML — Scikit-learn, feature engineering, model evaluation, benchmarking
-- Document AI — OCR, contract intelligence, PDF parsing
-- Quant & Statistics — Monte Carlo simulation, probability modeling, financial analysis
+[GitHub](https://github.com/panicAtTheCompile) · [LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:harshitapulavarti@gmail.com)
 
-## Currently
+</div>
 
-- Research Intern @ University of Victoria — Music Information Retrieval
-- AI Systems Intern @ ICAR — Building RAG-based academic assistant for 1,000+ students
-- ML Intern @ FusionAIX — On-site, Hyderabad, Telangana
+---
 
-## Featured Projects
+## Areas of Work
+
+| Machine Learning | NLP & Information Retrieval |
+|:---|:---|
+| Predictive modeling, feature engineering, model evaluation and benchmarking | RAG, LLM applications, semantic search, sentiment analysis and document processing |
+
+| Data & Analytics | Statistics & Quantitative Modeling |
+|:---|:---|
+| Python, SQL, data analysis and visualization | Probability, Monte Carlo simulation and financial analysis |
+
+## Experience
+
+**Research Intern — University of Victoria**
+- Music Information Retrieval
+
+**AI Systems Intern — ICAR**
+- Developing a RAG-based academic assistant for over 1,000 students.
+
+**ML Intern — FusionAIX**
+- Machine learning development, on-site, Hyderabad.
+
+## Selected Projects
 
 | Project | What it does |
 | --- | --- |
@@ -27,17 +43,18 @@ I work on machine learning systems, NLP, information retrieval, statistical mode
 | [MIR Benchmarking Study](https://github.com/panicAtTheCompile/mir-benchmarking-study) | Beat-tracking evaluation on 993 tracks (UVic Research) |
 | [Dead Heat Analysis](https://github.com/panicAtTheCompile/dead-heat-analysis) | Monte Carlo + Kelly Criterion on 500+ historical records |
 
-## GitHub Activity
+## Contribution Activity
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=panicAtTheCompile&background=201B2B&border=514461&stroke=514461&ring=CDBCF5&fire=F4AFCF&currStreakNum=F8DCEB&sideNums=CDBCF5&currStreakLabel=F4AFCF&sideLabels=E8DDF8&dates=B9A9CC" alt="GitHub Streak" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=panicAtTheCompile&bg_color=201B2B&color=E8DDF8&line=CDBCF5&point=F4AFCF&area=true&area_color=CDBCF5&title_color=F4AFCF&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Activity Graph" />
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=panicAtTheCompile&bg_color=171321&color=E8DDF8&line=CDBCF5&point=F4AFCF&area=true&area_color=49345E&title_color=F4AFCF&hide_border=true&custom_title=Contribution%20History" width="100%" alt="Contribution Graph" />
 
-## Connect
+</div>
 
-- Email: [harshitapulavarti@gmail.com](mailto:harshitapulavarti@gmail.com)
-- GitHub: [panicAtTheCompile](https://github.com/panicAtTheCompile)
+---
+
+<div align="center">
+
+[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](https://github.com/panicAtTheCompile) · [Email](mailto:harshitapulavarti@gmail.com)
+
+</div>
