@@ -10,10 +10,10 @@ I build end-to-end ML systems from NLP pipelines and RAG agents to statistical m
 - 📝 **Document AI** - OCR, contract intelligence, PDF parsing
 - 📈 **Quant & Stats** - Monte Carlo simulation, probability modeling, financial analysis
 
-## Currently
-- 🔬 Research Intern @ University of Victoria - Music Information Retrieval
+## Experience
 - 🌾 AI Systems Intern @ ICAR - Building RAG-based academic assistant for 1,000+ students
-- 💼 ML intern @ FusionAIX(on-site, Hyd, Telangana)
+- 🔬 Ex-Research Intern @ University of Victoria - Music Information Retrieval
+- 💼 Ex-ML intern @ FusionAIX(on-site, Hyd, Telangana)
 
 ## Featured Projects
 | Project | What it does |
